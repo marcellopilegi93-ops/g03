@@ -4,19 +4,16 @@ Site do projeto de extensão **Conecta IFSP Guarulhos: Aproximação Comunitári
 
 O projeto fortalece a relação entre o campus e a comunidade: divulga a instituição, escuta a sociedade, identifica demandas e desenvolve ações extensionistas para atendê-las. O [resumo completo](docs/resumo.md) está em `docs/`.
 
-**Endereço:** https://g02.extencom.gru.br/
+**Endereço:** https://g03.extencom.gru.br/
 
 ## Integrantes
 
-- Alissa Uehara
-- Fernando Ryuiti Ikeda
-- Gabriel Angeli
-- Gabriel Henrique Araujo dos Santos
-- Guilherme Estevam de Lima
-- Isabelly Victória
-- João Damitto
-- Nicolas Turci Dias
-- Raquel de Oliveira Ferraz
+- Gustavo Ribeira Correa
+- Kaique Lodi Mignanelli
+- Marcello Pilegi Costa
+- Micaelly Pereira Nerys
+- Pedro Henrique Andrade Oliveira
+- Pedro Henrique Medeiros dos Passos
 
 **Demandante:** [IFSP Campus Guarulhos](https://gru.ifsp.edu.br/)
 
